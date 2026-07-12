@@ -1,34 +1,35 @@
 {
-  "name": "soyun.es",
-  "version": "0.0.1",
-  "description": "Soyun Website",
-  "main": " ",
-  "scripts": {
-    "install": "bower install",
-    "test": " "
-  },
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/davidbarna/soyun.es.git"
-  },
-  "author": "davidbarna <davidbarna@gmail.com>",
-  "license": "ISC",
-  "bugs": {
-    "url": "https://github.com/davidbarna/soyun.es/issues"
-  },
-  "homepage": "https://github.com/davidbarna/soyun.es",
-  "devDependencies": {
-    "connect-livereload": "^0.4.0",
-    "del": "^0.1.2",
-    "express": "^4.8.8",
-    "gulp": "^3.8.11",
-    "gulp-coffee": "^2.2.0",
-    "gulp-concat": "^2.3.5",
-    "gulp-imagemin": "^1.0.1",
-    "gulp-jade": "^0.7.0",
-    "gulp-sourcemaps": "^1.1.4",
-    "gulp-uglify": "^1.0.1",
-    "tiny-lr": "^0.1.1",
-    "source-map": "0.5.3"
-  }
+	"name": "soyun.es",
+	"version": "0.0.1",
+	"description": "Soyun Website",
+	"private": true,
+	"type": "module",
+	"license": "ISC",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/davidbarna/soyun.es.git"
+	},
+	"author": "davidbarna <davidbarna@gmail.com>",
+	"bugs": {
+		"url": "https://github.com/davidbarna/soyun.es/issues"
+	},
+	"homepage": "https://github.com/davidbarna/soyun.es",
+	"scripts": {
+		"dev": "vite",
+		"build": "vite build",
+		"preview": "vite preview",
+		"typecheck": "tsc --noEmit",
+		"lint": "biome check .",
+		"lint:fix": "biome check --write .",
+		"test": "vitest run"
+	},
+	"dependencies": {
+		"three": "^0.185.1"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "^2.5.3",
+		"typescript": "^7.0.2",
+		"vite": "^8.1.4",
+		"vitest": "^4.1.10"
+	}
 }
